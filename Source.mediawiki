@@ -1,5 +1,5 @@
 == Overview ==
 
-[[Media:Four51DocumentActions Source.zip]] is a zip file that contains the uncompiled source file used to create the Four51 Actions library.
+[https://github.com/Four51/Four51StorefrontWiki/raw/master/Four51DocumentActionsSource.zip Four51DocumentActionsSource.zip] is a zip file that contains the uncompiled source file used to create the Four51 Actions library.
 
 If you wish to contribute to this project, please contact the administrator through the Four51 Support system.
