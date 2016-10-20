@@ -1,1 +1,1 @@
-[[https://github.com/Four51/Four51Wiki/blob/master/Four51_Storefront.png]]
+[[https://github.com/Four51/Four51StorefrontWiki/blob/master/Four51_Storefront.png]]
