@@ -1,5 +1,5 @@
 == Overview ==
-[https://github.com/Four51/Four51StorefrontWiki/raw/master/Four51Actions%20Testing.zip Four51Actions Testing.zip] 
+[https://github.com/Four51/Four51StorefrontWiki/raw/master/Four51Actions%20Testing.zip Sample Project] 
 is a zip file containing a usage example for every document action method.  
 
 Please feel free to download this project and use as a guide in configuring your Four51 Actions.
