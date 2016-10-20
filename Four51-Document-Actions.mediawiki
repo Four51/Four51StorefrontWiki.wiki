@@ -1,0 +1,117 @@
+Four51 Document Actions are a collection of Pageflex Document Action scripts made available to members who have completed Certified Designer Course (Formerly Level III Pageflex Training).  The defined actions are provided to help you modify documents more easily.  Pageflex defines document actions as:
+
+<blockquote style="background-color:lightgray">Document actions are scripts you write to modify a document directly, using the Pageflex Document Action API. Document actions are executed by Pageflex Server in the context of a particular job or session, or by Pageflex Studio when previewing a job. You can define a series of document actions to be performed every time a particular job is executed or previewed.</blockquote>
+
+Four51 has identified many common methods of document and data manipulation and published these in the Four51 Actions assembly.  You are free to leverage the power of these actions in any of your projects.  The development of additional methods will be a continuing process.
+
+== [[Configuring]] ==
+<ol>
+	<li>Save the [[Media:Four51DocumentActions.zip]] file to the project's Document Actions folder.</li>
+	<li>Open or create your project file and then open or create any job options properties window.</li>
+	<li>Click the Document Options link in the left-hand navigation.</li>
+	<li>Click the Customa Actions radio button.  The table of available actions will become enabled.</li>
+	<li>Click the Add button to see the dropdown list of available Action Library files.  Select the Four51Actions.dll option.</li>
+	<li>Click the dropdown list in the Class column and select the only option available, Four51.Actions.</li>
+	<li>Choose desired method in the Method column dropdown.</li>
+	<li>Click the Arguments column to display the "…" button.  Click the "…" button to open the arguments window.  Fill in the arguments using the guidelines documented for each method.</li>
+	<li><b>Move your custom actions to the top of the list to ensure they are run before the variables are evaluated.  If they are not at the top you will not see the results of the actions.</b></li>
+</ol>
+
+== Classes, Structs and Enums ==
+<h4>[[Four51.Actions]]</h4>
+<ol>
+	<li>[[FormatSpecValueFromToolbar]]</li>
+	<li>[[MultiAdd]]</li>
+	<li>[[Add]]</li>
+	<li>[[Bold]]</li>
+	<li>[[CharacterCount]]</li>
+	<li>[[Code39]]</li>
+	<li>[[Code39FullASCII]]</li>
+	<li>[[Compare]]</li>
+	<li>[[DefineBackgroundColor]]</li>
+	<li>[[DefineBorder]]</li>
+	<li>[[DefineParagraphStyle]]</li>
+	<li>[[Divide]]</li>
+	<li>[[MultiDivide]]</li>
+	<li>[[EAN13]]</li>
+	<li>[[Equal]]</li>
+	<li>[[FormatDate]]</li>
+	<li>[[FormatNumber]]</li>
+	<li>[[FormatString]]</li>
+	<li>[[GetPositionIndex]]</li>
+	<li>[[GreaterThan]]</li>
+	<li>[[If]]</li>
+	<li>[[InsertImage]]</li>
+	<li>[[InsertText]]</li>
+	<li>[[Italic]]</li>
+	<li>[[LastPositionIndex]]</li>
+	<li>[[LessThan]]</li>
+	<li>[[LowerCase]]</li>
+	<li>[[Multiply]]</li>
+	<li>[[MultiLineAppend]]</li>
+	<li>[[MultiMultiply]]</li>
+	<li>[[PadEnd]]</li>
+	<li>[[PadStart]]</li>
+        <li>[[PadStartTrim]]</li>
+	<li>[[PostNet]]</li>
+	<li>[[Prefix]]</li>
+	<li>[[ReplaceText]]</li>
+	<li>[[ResizePage]]</li>
+	<li>[[ResizePageHeight]]</li>
+	<li>[[ResizePageWidth]]</li>
+	<li>[[ResizePageByPercentage]]</li>
+	<li>[[ScaleImageToFill]]</li>
+	<li>[[Select]]</li>
+	<li>[[SelectImage]]</li>
+	<li>[[SharedAreaTemplate]]</li>
+	<li>[[SharedImage]]</li>
+	<li>[[SharedTemplate]]</li>
+	<li>[[SharedText]]</li>
+	<li>[[Subscript]]</li>
+	<li>[[SubString]]</li>
+	<li>[[Subtract]]</li>
+	<li>[[MultiSubtract]]</li>
+	<li>[[Suffix]]</li>
+	<li>[[Superscript]]</li>
+	<li>[[Trim]]</li>
+	<li>[[TrimEnd]]</li>
+	<li>[[TrimStart]]</li>
+	<li>[[TitleCase]]</li>
+	<li>[[UPCVersionA]]</li>
+	<li>[[Underline]]</li>
+	<li>[[UpperCase]]</li>
+</ol>
+<h4>[[Four51.IDAutomationMethods]]</h4>
+<ol>
+	<li>[[IDAutomation.PostNet]]</li>
+	<li>[[IDAutomation.Codabar]]</li>
+	<li>[[IDAutomation.Code11]]</li>
+	<li>[[IDAutomation.Code128]]</li>
+	<li>[[IDAutomation.Code39]]</li>
+	<li>[[IDAutomation.Code93]]</li>
+	<li>[[IDAutomation.EAN13]]</li>
+	<li>[[IDAutomation.EAN8]]</li>
+	<li>[[IDAutomation.Interleaved2of5]]</li>
+	<li>[[IDAutomation.MSIPlessey]]</li>
+	<li>[[IDAutomation.RM4SCC]]</li>
+	<li>[[IDAutomation.UPCA]]</li>
+	<li>[[IDAutomation.UPCE]]</li>
+	<li>[[IDAutomation.IntelligentMail]]</li>
+</ol>
+<h4>[[Four51.Actions.BarcodeSymbology]]</h4>
+<h4>[[Four51.Actions.CmykColor]]</h4>
+<h4>[[Four51.Actions.ColorTypes]]</h4>
+<h4>[[Four51.Actions.Four51ActionsException]]</h4>
+<h4>[[Four51.Actions.RgbColor]]</h4>
+
+== Supporting Methods ==
+<ul>
+	<li>[[Break]]</li>
+	<li>[[CharReplacement]]</li>
+	<li>[[DefinedColor]]</li>
+	<li>[[ParseArray]]</li>
+	<li>[[SelectCaseMatches]]</li>
+	<li>[[SharedResource]]</li>
+	<li>[[Variable]]</li>
+	<li>[[Four51.Actions.N]]</li>
+</ul>
