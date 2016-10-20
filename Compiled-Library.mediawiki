@@ -1,6 +1,6 @@
 == Overview ==
 
-[[Four51DocumentActions.zip]] is a zip file containing the dynamic link library (dll) that must be referenced in your Pageflex Persona project Document Actions folder. 
+[https://github.com/Four51/Four51StorefrontWiki/raw/master/Four51DocumentActions.zip Four51DocumentActions] is a zip file containing the dynamic link library (dll) that must be referenced in your Pageflex Persona project Document Actions folder. 
 
 This file is the validly signed library that is authorized to upload through the Four51 Project Upload utility.
 
