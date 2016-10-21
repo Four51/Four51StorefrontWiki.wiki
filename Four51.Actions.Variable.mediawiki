@@ -1,0 +1,16 @@
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+internal static Variable Variable(string var)
+{
+	try
+	{
+		return Application.GetVariable(var);
+	}
+	catch (Pageflex.Scripting.Exceptions.VariableNotFoundException ex)
+	{
+		throw new Four51ActionsException(ex.Message);
+	}
+}
+</source>
+</div>
