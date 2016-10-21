@@ -1,2 +1,19 @@
 == Overview ==
 IDAutomation provide Barcode Fonts that can be used in your project.
+
+<ol>
+	<li>[[IDAutomation.Codabar]]</li>
+	<li>[[IDAutomation.Code11]]</li>
+	<li>[[IDAutomation.Code128]]</li>
+	<li>[[IDAutomation.Code39]]</li>
+	<li>[[IDAutomation.Code93]]</li>
+	<li>[[IDAutomation.EAN13]]</li>
+	<li>[[IDAutomation.EAN8]]</li>
+	<li>[[IDAutomation.IntelligentMail]]</li>
+	<li>[[IDAutomation.Interleaved2of5]]</li>
+	<li>[[IDAutomation.MSIPlessey]]</li>
+	<li>[[IDAutomation.PostNet]]</li>
+	<li>[[IDAutomation.RM4SCC]]</li>
+	<li>[[IDAutomation.UPCA]]</li>
+	<li>[[IDAutomation.UPCE]]</li>
+</ol>
