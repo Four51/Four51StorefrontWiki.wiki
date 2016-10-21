@@ -1,0 +1,41 @@
+== Overview ==
+
+Applies underline attribute to specified text.
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The variable containing the text to format.  Variable must be Formatted Text type.
+	
+'''Character''' (''multiple'')
+	The character(s) to find and underline.
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+Applicable for applying underline attributes to specific subsets of text within variables.  For example, you may specify "cow" is underlined in the action.  If the user enters "the cow jumped over the moon" the action would apply the underline attribute only to "cow" in the text.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void Underline(string SpecName, object Character, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		Variable(SpecName).Value = Variable(SpecName).Value.Replace((string)Character, String.Format("<_char underline='true'>{0}</_char>", (string)Character));
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(String.Format("{0}{1}", ex.Message, (string)ErrorMessage != String.Empty ? Environment.NewLine + (string)ErrorMessage : String.Empty));
+	}
+}
+</source>
+</div>
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[Variable]]</li>
+</ul>
