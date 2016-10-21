@@ -19,68 +19,6 @@ Four51 has identified many common methods of document and data manipulation and 
 
 == Classes, Structs and Enums ==
 <h4>[[Four51 Actions]]</h4>
-<ol>
-	<li>[[FormatSpecValueFromToolbar]]</li>
-	<li>[[MultiAdd]]</li>
-	<li>[[Add]]</li>
-	<li>[[Bold]]</li>
-	<li>[[CharacterCount]]</li>
-	<li>[[Code39]]</li>
-	<li>[[Code39FullASCII]]</li>
-	<li>[[Compare]]</li>
-	<li>[[DefineBackgroundColor]]</li>
-	<li>[[DefineBorder]]</li>
-	<li>[[DefineParagraphStyle]]</li>
-	<li>[[Divide]]</li>
-	<li>[[MultiDivide]]</li>
-	<li>[[EAN13]]</li>
-	<li>[[Equal]]</li>
-	<li>[[FormatDate]]</li>
-	<li>[[FormatNumber]]</li>
-	<li>[[FormatString]]</li>
-	<li>[[GetPositionIndex]]</li>
-	<li>[[GreaterThan]]</li>
-	<li>[[If]]</li>
-	<li>[[InsertImage]]</li>
-	<li>[[InsertText]]</li>
-	<li>[[Italic]]</li>
-	<li>[[LastPositionIndex]]</li>
-	<li>[[LessThan]]</li>
-	<li>[[LowerCase]]</li>
-	<li>[[Multiply]]</li>
-	<li>[[MultiLineAppend]]</li>
-	<li>[[MultiMultiply]]</li>
-	<li>[[PadEnd]]</li>
-	<li>[[PadStart]]</li>
-        <li>[[PadStartTrim]]</li>
-	<li>[[PostNet]]</li>
-	<li>[[Prefix]]</li>
-	<li>[[ReplaceText]]</li>
-	<li>[[ResizePage]]</li>
-	<li>[[ResizePageHeight]]</li>
-	<li>[[ResizePageWidth]]</li>
-	<li>[[ResizePageByPercentage]]</li>
-	<li>[[ScaleImageToFill]]</li>
-	<li>[[Select]]</li>
-	<li>[[SelectImage]]</li>
-	<li>[[SharedAreaTemplate]]</li>
-	<li>[[SharedImage]]</li>
-	<li>[[SharedTemplate]]</li>
-	<li>[[SharedText]]</li>
-	<li>[[Subscript]]</li>
-	<li>[[SubString]]</li>
-	<li>[[Subtract]]</li>
-	<li>[[MultiSubtract]]</li>
-	<li>[[Suffix]]</li>
-	<li>[[Superscript]]</li>
-	<li>[[Trim]]</li>
-	<li>[[TrimEnd]]</li>
-	<li>[[TrimStart]]</li>
-	<li>[[TitleCase]]</li>
-	<li>[[UPCVersionA]]</li>
-	<li>[[Underline]]</li>
-	<li>[[UpperCase]]</li>
-</ol>
 <h4>[[Four51.IDAutomationMethods]]</h4>
 <ol>
 	<li>[[IDAutomation.PostNet]]</li>
