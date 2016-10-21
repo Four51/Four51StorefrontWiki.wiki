@@ -6,7 +6,7 @@ Four51 has identified many common methods of document and data manipulation and 
 
 == [[Configuring]] ==
 <ol>
-	<li>Save the [[Media:Four51DocumentActions.zip]] file to the project's Document Actions folder.</li>
+	<li>Save the [https://github.com/Four51/Four51StorefrontWiki/raw/master/Four51DocumentActions.zip Four51DocumentActions] file to the project's Document Actions folder.</li>
 	<li>Open or create your project file and then open or create any job options properties window.</li>
 	<li>Click the Document Options link in the left-hand navigation.</li>
 	<li>Click the Customa Actions radio button.  The table of available actions will become enabled.</li>
