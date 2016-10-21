@@ -1,0 +1,50 @@
+== Overview ==
+
+Performs mathematical operation of division between two variables and formats number when specified.
+
+== Parameters ==
+
+'''NumberA''' (''multiple'')
+	The variable containing the first value in the operation
+	
+'''NumberB''' (''multiple'')
+	The variable containing the second value in the operation
+	
+'''SpecName''' (''constant'')
+	The name of the variable for operation result assignment
+	
+'''NumberFormatCode''' (''multiple'')
+	The numeric format code (see addendum 1)
+	
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+Performs simple mathematical calculation and returns the result to a defined variable which may be used in other defined actions.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void Divide(object NumberA, object NumberB, string SpecName, object NumberFormatCode, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		double z = N(NumberA) / N(NumberB);
+		Variable(SpecName).Value = z.ToString((string)NumberFormatCode);
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[Four51.Actions.Variable]]</li>
+<li>[[Four51.Actions.N]]</li>
+</ul>
