@@ -1,0 +1,42 @@
+== Overview ==
+
+Trims specified characters from the beginning of a variable value
+
+== Parameters ==
+
+'''SpecName''' (''multiple'')
+	The name of the variable for operation result assignment
+
+'''Characters''' (''multiple'')
+	The variable containing the number of total characters
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+The Characters parameter can be a grouping of characters.  It is not limited to just one.  For example: If you specify to trim "01" from the value "0023423423111" the result will be "23423423111".
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void TrimStart(string SpecName, object Characters, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		var text = Variable(SpecName).Value;
+		Variable(SpecName).Value = text.TrimStart(((string)Characters).ToCharArray());
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Variable]]</li>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+</ul>
