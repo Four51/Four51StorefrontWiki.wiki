@@ -4,7 +4,7 @@ Four51 Document Actions are a collection of Pageflex Document Action scripts mad
 
 Four51 has identified many common methods of document and data manipulation and published these in the Four51 Actions assembly.  You are free to leverage the power of these actions in any of your projects.  The development of additional methods will be a continuing process.
 
-== [[Configuring]] ==
+== Configuring ==
 <ol>
 	<li>Save the [https://github.com/Four51/Four51StorefrontWiki/raw/master/Four51DocumentActions.zip Four51DocumentActions] file to the project's Document Actions folder.</li>
 	<li>Open or create your project file and then open or create any job options properties window.</li>
