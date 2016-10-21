@@ -1,0 +1,48 @@
+== Overview ==
+
+Pads the beginning of a variable with characters.
+
+== Parameters ==
+
+'''SpecName''' (''multiple'')
+	The name of the variable for operation result assignment
+
+'''Count''' (''multiple'')
+	The variable containing the number of total characters
+
+'''Character''' (''constant'')
+	The character to pad
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+Padding adds the specified character to the beginning of the variable value for the length of the Count.  For example, if you pad "Four51" with "." for a count of 10 the result would be "..........Four51"
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void PadStart(string SpecName, object Count, object Character, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		var text = Variable(SpecName).Value;
+		var pad = text.Length + (int)N(Count);
+		Variable(SpecName).Value = text.PadLeft(pad, Convert.ToChar(Character));
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Variable]]</li>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[Four51.Actions.N]]</li>
+</ul>
