@@ -18,7 +18,7 @@ Four51 has identified many common methods of document and data manipulation and 
 </ol>
 
 == Classes, Structs and Enums ==
-<h4>[[Four51.Actions]]</h4>
+<h4>[[Four51 Actions]]</h4>
 <ol>
 	<li>[[FormatSpecValueFromToolbar]]</li>
 	<li>[[MultiAdd]]</li>
