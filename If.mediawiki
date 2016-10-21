@@ -1,0 +1,50 @@
+== Overview ==
+
+Performs a traditional If statement and returns the evaluated value.
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The variable for assignment of the resulting boolean value.
+	
+'''CompareA''' (''multiple'')
+	The first object of comparison.
+	
+'''CompareB''' (''multiple'')
+	The second object of comparison.
+	
+'''ResultYes''' (''multiple'')
+	The value resulting in a positive comparison.
+	
+'''ResultNo''' (''multiple'')
+	The value resulting in a negative comparison.
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+This method takes the two comparison variables and performs an comparison.  If the comparison is true the ResultYes value and if false ResultNo is assigned to the SpecName.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void If(string SpecName, object CompareA, object CompareB, object ResultYes, object ResultNo, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		Variable(SpecName).Value = CompareA.Equals(CompareB) ? (string)ResultYes : (string)ResultNo;
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[Variable]]</li>
+</ul>
