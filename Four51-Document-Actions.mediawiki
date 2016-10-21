@@ -20,22 +20,6 @@ Four51 has identified many common methods of document and data manipulation and 
 == Classes, Structs and Enums ==
 <h4>[[Four51 Actions]]</h4>
 <h4>[[Four51.IDAutomationMethods]]</h4>
-<ol>
-	<li>[[IDAutomation.PostNet]]</li>
-	<li>[[IDAutomation.Codabar]]</li>
-	<li>[[IDAutomation.Code11]]</li>
-	<li>[[IDAutomation.Code128]]</li>
-	<li>[[IDAutomation.Code39]]</li>
-	<li>[[IDAutomation.Code93]]</li>
-	<li>[[IDAutomation.EAN13]]</li>
-	<li>[[IDAutomation.EAN8]]</li>
-	<li>[[IDAutomation.Interleaved2of5]]</li>
-	<li>[[IDAutomation.MSIPlessey]]</li>
-	<li>[[IDAutomation.RM4SCC]]</li>
-	<li>[[IDAutomation.UPCA]]</li>
-	<li>[[IDAutomation.UPCE]]</li>
-	<li>[[IDAutomation.IntelligentMail]]</li>
-</ol>
 <h4>[[Four51.Actions.BarcodeSymbology]]</h4>
 <h4>[[Four51.Actions.CmykColor]]</h4>
 <h4>[[Four51.Actions.ColorTypes]]</h4>
