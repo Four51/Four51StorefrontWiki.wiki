@@ -1,0 +1,43 @@
+== Overview ==
+
+Assigns an image resource to the supplied image element.
+
+== Parameters ==
+
+'''ImageElement''' (''multiple'')
+	The image element in the Template. The name property is assigned in the Info tab of the element properties.
+	
+'''Source''' (''multiple'')
+	The value determining the image source.
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+This method takes the Source variable and locates a matching image in the images folder of the project.  If located, that image is assigned to the element identified.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void InsertImage(object ImageElement, object Source, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		Image img = (Image)Application.CurrentDocument.FindElement((string)ImageElement);
+		img.Source = (string)Source;
+		if (img.SourceResolved == null)
+			throw new Exception("Image resource not found.");
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+</ul>
