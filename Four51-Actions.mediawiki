@@ -6,50 +6,70 @@ Error handling is controlled through the Four51 Document Actions class library. 
 
 <h4>Existing Four51 Document Actions:</h4>
 <ol>
-	<li>[[Break]]</li>
-	<li>[[CharReplacement]]</li>
-	<li>[[DefinedColor]]</li>
-	<li>[[SelectCaseMatches]]</li>
-	<li>[[SharedResource]]</li>
-	<li>[[Variable]]</li>
-	<li>[[FormatSpecValueFromToolbar]]</li>
 	<li>[[Add]]</li>
 	<li>[[Bold]]</li>
+	<li>[[Break]]</li>
+	<li>[[CharacterCount]]</li>
+	<li>[[CharReplacement]]</li>
 	<li>[[Code39]]</li>
 	<li>[[Code39FullASCII]]</li>
 	<li>[[Compare]]</li>
 	<li>[[DefineBackgroundColor]]</li>
 	<li>[[DefineBorder]]</li>
+	<li>[[DefinedColor]]</li>
 	<li>[[DefineParagraphStyle]]</li>
 	<li>[[Divide]]</li>
 	<li>[[EAN13]]</li>
+	<li>[[Equal]]</li>
 	<li>[[FormatDate]]</li>
 	<li>[[FormatNumber]]</li>
+	<li>[[FormatSpecValueFromToolbar]]</li>
+	<li>[[FormatString]]</li>
 	<li>[[GetPositionIndex]]</li>
+	<li>[[GreaterThan]]</li>
 	<li>[[If]]</li>
 	<li>[[InsertImage]]</li>
 	<li>[[InsertText]]</li>
 	<li>[[Italic]]</li>
+	<li>[[LastPositionIndex]]</li>
+	<li>[[LessThan]]</li>
 	<li>[[LowerCase]]</li>
 	<li>[[Multiply]]</li>
+	<li>[[MultiAdd]]</li>
+	<li>[[MultiDivide]]</li>
+	<li>[[MultiMultiply]]</li>
+	<li>[[MultiSubtract]]</li>
+	<li>[[MultiLineAppend]]</li>
+	<li>[[PadEnd]]</li>
+	<li>[[PadStart]]</li>
+	<li>[[PadStartTrim]]</li>
 	<li>[[PostNet]]</li>
 	<li>[[Prefix]]</li>
 	<li>[[ReplaceText]]</li>
 	<li>[[ResizePage]]</li>
+	<li>[[ResizePageByPercentage]]</li>
 	<li>[[ResizePageHeight]]</li>
 	<li>[[ResizePageWidth]]</li>
-	<li>[[ResizePageByPercentage]]</li>
+	<li>[[ScaleImageToFill]]</li>
 	<li>[[Select]]</li>
+	<li>[[SelectCaseMatches]]</li>
 	<li>[[SelectImage]]</li>
 	<li>[[SharedAreaTemplate]]</li>
 	<li>[[SharedImage]]</li>
+	<li>[[SharedResource]]</li>
 	<li>[[SharedTemplate]]</li>
 	<li>[[SharedText]]</li>
 	<li>[[Subscript]]</li>
+	<li>[[SubString]]</li>
 	<li>[[Subtract]]</li>
 	<li>[[Suffix]]</li>
 	<li>[[Superscript]]</li>
-	<li>[[UPCVersionA]]</li>
+	<li>[[TitleCase]]</li>
+	<li>[[Trim]]</li>
+	<li>[[TrimEnd]]</li>
+	<li>[[TrimStart]]</li>
 	<li>[[Underline]]</li>
+	<li>[[UPCVersionA]]</li>
 	<li>[[UpperCase]]</li>
+	<li>[[Variable]]</li>
 </ol>
