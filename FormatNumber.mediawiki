@@ -1,0 +1,44 @@
+== Overview ==
+
+Attempts to parse the input variable as a defined number type.
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The variable containing the input to be converted. 
+
+'''NumberFormatCode''' (''multiple | optional'')
+	The number format code (see addendum 2).
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+This method accepts the value supplied in the variable and formats it utilizing the code supplied.  The format reference is available in the [http://msdn.microsoft.com/en-us/library/0c899ak8(v=vs.85).aspx MSDN]
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void FormatNumber(string SpecName, object NumberFormatCode, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		double val = N(Variable(SpecName).Value);
+		Variable(SpecName).Value = val.ToString((string)NumberFormatCode);
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[Four51.Actions.Variable]]</li>
+<li>[[Four51.Actions.N]]</li>
+</ul>
