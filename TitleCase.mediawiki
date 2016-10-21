@@ -1,0 +1,38 @@
+== Overview ==
+
+Converts all words to Title Case.
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The variable containing the text to format.
+	
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+This method simply converts the first letter of all words to upper case.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void TitleCase(string SpecName, object ErrorMessage) {
+	Break();
+	try {
+		var val = Variable(SpecName).Value;
+		CultureInfo info = Thread.CurrentThread.CurrentCulture;
+		TextInfo text = info.TextInfo;
+		Variable(SpecName).Value = text.ToTitleCase(val);
+	}
+	catch (Exception ex) {
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[Variable]]</li>
+</ul>
