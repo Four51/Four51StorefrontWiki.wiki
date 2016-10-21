@@ -1,0 +1,44 @@
+== Overview ==
+
+Returns the comparison result of the two supplied values.
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The name of the variable for comparison result assignment.  Values are: true, false.
+	
+'''CompareA''' (''multiple'')
+	Comparison operator.
+	
+'''CompareB''' (''multiple'')
+	Comparison operator.
+	
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+This method performs a simple comparison of the values assigned to the two supplied parameters.  The return value is a string representation of a boolean (true or false). You could use this method as a rule evaluation. For example: If SpecName Is "true" Result Is image.jpg. 
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void Compare(string SpecName, object CompareA, object CompareB, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		Variable(SpecName).Value = CompareA.Equals(CompareB).ToString();
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Variable]]</li>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+</ul>
