@@ -1,0 +1,13 @@
+== Overview ==
+A private function for calculating the barcode value of the EAN13 barcode.
+
+== Source Code == 
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+internal static char EvenBar(string value)
+{
+	var t = 75 + Convert.ToDouble(value);
+	return (char)t;
+}
+</source>
+</div>
