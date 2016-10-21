@@ -1,0 +1,19 @@
+== Overview ==
+Method to assign a resource from the Four51 shared resource feature.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+internal static Variable SharedResource(object variable, object sharedPath)
+{
+	try
+	{
+		return SharedUNCPath + (string)sharedPath + "\\" + resource;
+	}
+	catch (Pageflex.Scripting.Exceptions.VariableNotFoundException ex)
+	{
+		throw new Four51ActionsException(ex.Message);
+	}
+}
+</source>
+</div>
