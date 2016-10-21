@@ -1,0 +1,41 @@
+== Overview ==
+
+Prepend text to the value in the supplied variable. 
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The variable containing the text to prepend the prefix.
+	
+'''Prefix''' (''multiple'')
+	The value to prepend to the variable.
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+This method simply applies a prefix to the variable specified.  For example, a prefix of "Phone: " applied to a value of "321.654.9877" results in "Phone: 321.654.9877".
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void Prefix(string SpecName, object Prefix, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		Variable(SpecName).Value = String.Format("{0}{1}", Prefix, Variable(SpecName).Value);
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[Variable]]</li>
+</ul>
