@@ -1,0 +1,46 @@
+== Overview ==
+
+Creates a Pageflex.Scripting.Color object and assigns appropriate values based on type.
+
+== Syntax ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+DefinedColor("CustomColor_CMYK", "cmyk", "100-80-60-0");
+</source>
+</div>
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+internal static string DefinedColor(object Color, object ColorType, object Definition)
+{
+	uint val;
+	object type;
+
+	bool IsNamed = !(UInt32.TryParse(ColorType.ToString(), out val));
+	if (IsNamed)
+		type = Enum.Parse(typeof(ColorTypes), (string)ColorType, true);
+	else
+		type = (ColorTypes)Convert.ToUInt32(ColorType);
+
+	switch ((ColorTypes)type)
+	{
+		case ColorTypes.Cmyk:
+			return new CmykColor((string)Color, (string)Definition).ToString();
+		case ColorTypes.Rgb:
+			return new RgbColor((string)Color, (string)Definition).ToString();
+		case ColorTypes.Name:
+			return (string)Color;
+		default:
+			throw new Four51ActionsException("Color type or definition not valid.");
+	}
+}
+</source>
+</div>
+
+== References ==
+<ul>
+<li>[[Four51.Four51ActionsException]]</li>
+<li>[[Four51.ColorTypes]]</li>
+<li>[[Four51.CmykColor]]</li>
+<li>[[Four51.RgbColor]]</li>
+</ul>
