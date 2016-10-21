@@ -1,0 +1,12 @@
+== Overview ==
+Enumeration for available color types.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+internal enum ColorTypes
+{
+	Name, Rgb, Cmyk
+}
+</source>
+</div>
