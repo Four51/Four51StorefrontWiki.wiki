@@ -1,0 +1,46 @@
+== Overview ==
+
+Inserts text, at the supplied position, in the supplied variable value.
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The variable containing the text to format.
+	
+'''Position''' (''multiple'')
+	The index or position where the text is inserted.
+	
+'''Text''' (''multiple'')
+	The value containing the text to insert.	
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+This method locates the index supplied and inserts the text into the value.  For example, if you supplied a Position of 12 and text " x1234" the value "321.654.9877" would be returned as "321.654.9877 x1234".
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void InsertText(string SpecName, object Position, object Text, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		Variable(SpecName).Value = Variable(SpecName).Value.Insert((int)N(Position), (string)Text);
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[Four51.Actions.Variable]]</li>
+<li>[[Four51.Actions.N]]</li>
+</ul>
