@@ -1,0 +1,14 @@
+== Overview ==
+Used for debugging purposes.  When active configuration is set to debug and document action uses the compiled library this method will force the compiler to break.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+internal static void Break()
+{
+#if DEBUG
+	System.Diagnostics.Debugger.Break();
+#endif
+}
+</source>
+</div>
