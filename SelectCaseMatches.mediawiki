@@ -1,0 +1,16 @@
+== Overview ==
+Utilizing a regular expression, a formatted string is parsed and returned as an array.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+internal static string[] SelectCaseMatches(object SourceArray)
+{
+	Regex reg;
+	string pattern = "{(?<tag>.*?)}"; // format = {key=pair}
+
+	reg = new Regex(pattern, RegexOptions.Singleline);
+	return reg.Split((string)SourceArray);
+}
+</source>
+</div>
