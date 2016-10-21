@@ -1,0 +1,10 @@
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+internal static float N(object X)
+{
+	if ((string)X == "") return 0;
+	return float.Parse((string)X);
+}
+</source>
+</div>
