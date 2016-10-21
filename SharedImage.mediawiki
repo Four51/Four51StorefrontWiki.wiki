@@ -1,0 +1,50 @@
+== Overview ==
+
+Retrieves an Image Element resource stored in the Shared folder of the project.
+
+== Parameters ==
+
+'''ImageElement''' (''constant'')
+	The variable for assignment of the shared image.  Variable must be an Image type.
+	
+'''Name''' (''multiple'')
+	The name of the resource to retrieve.
+	
+'''SharedPath''' (''multiple'')
+	The shared path id provided by Four51.  It must contain the shared resource unique ID, and the project sub folder of the resources you are retrieving.
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Synopsis ==
+
+This method allows an easier method of shared Image usage.
+
+== Special Note ==
+Four51 designates a variable named '''four51sharedpath''' that contains the location of the shared resources in the application environment.  This path differs between environments such as the demo, beta and production environment.  You can override this value locally for testing.  Define the variable and in the job preview set the local file path value.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void SharedImage(object ImageElement, object Source, object SharedPath, object ErrorMessage)
+{
+	Break();
+	try
+	{
+		Image img = (Image)Application.CurrentDocument.FindElement((string)ImageElement);
+		img.Source = SharedUNCPath + (string)SharedPath + "\\" + (string)Source;
+		if (img.SourceResolved == null)
+			throw new Four51ActionsException("Shared resource not found");
+	}
+	catch (Exception ex)
+	{
+		throw new Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
+== Referenced Methods ==
+<ul>
+<li>[[Four51.Actions.Four51ActionsException]]</li>
+<li>[[SharedResource]]</li>
+</ul>
