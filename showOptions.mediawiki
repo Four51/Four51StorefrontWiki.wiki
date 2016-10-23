@@ -1,0 +1,18 @@
+== Overview ==
+This function finds the SELECT list options whose values or text match the given parameters and, if found, shows the hidden options.
+
+== Signature ==
+<big>showOptions(value[, …])</big>
+
+== Parameters ==
+( '''value''' ) One or more of the following:
+<ul><li>An individual value representing the text or value of an option.</li>
+<li>An array, where each item represents the value or text of an option.</li></ul>
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].showOptions('Testing1', 'Testing2');
+spec['SelectList'].showOptions(['Testing1', 'Testing2']);
+</source>
+</div>
