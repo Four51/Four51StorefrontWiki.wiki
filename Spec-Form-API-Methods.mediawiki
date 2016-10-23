@@ -18,7 +18,7 @@ Four51 Spec Form API is a collection of JavaScript functions made available to a
 <li>[[hideOption]]</li>
 <li>[[hideOptionAt]]</li>
 <li>[[hideOptionRange]]</li>
-<li>[[hideOptionRangeAt)]]</li>
+<li>[[hideOptionRangeAt]]</li>
 <li>[[hideOptions]]</li>
 <li>[[imgSrc]]</li>
 <li>[[insertOption]]</li>
