@@ -1,0 +1,45 @@
+== Overview ==
+This widget creates a drop down list of defined values and text and stores selections in text spec control.  
+
+== HTML Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<span class="States">[[TextSpec]]</span>
+</source>
+</div>
+== Advanced Scripting ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div>[[TextSpec]]</div>
+spec['TextSpec'].statedropdown({
+	valueType: "abbr", 
+	displayType: "full"
+});
+spec['TextSpec'].countrydropdown();
+</source>
+</div>
+
+== Options ==
+<ul><li>'''valueType''': Defines the value stored for the spec.  Choices include: "abbr" and "full".  "abbr" stores the abbreviation, and "full" stores the full name (Ex: full = abbr / Alabama = AL)</li>
+<li>'''displayType''': Defines the display text for the dropdown.  Principles are the same as valueType</li>
+<li>'''debug''': True or false.  When true the control holding the value is displayed.</li></ul>
+
+== Events ==
+'''onChange()''':  Triggered when the selection changes.
+
+== Properties ==
+<ul><li>'''selectedValue()''':  Gets the currently selected value.</li>
+<li>'''selectedText()''': Gets the currently selected display value.</li>
+<li>'''selectedIndex()''': Gets the currently selected index (0 based).</li></ul>
+
+== Events, Properties and Methods Examples ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['TextSpec'].statedropdown.onChange = function() {
+	alert(spec['TextSpec'].statedropdown.selectedText());
+}
+spec['TextSpec'].countrydropdown.onChange = function() {
+	alert(spec['TextSpec'].countrydropdown.selectedIndex());
+}
+</source>
+</div>
