@@ -1,0 +1,11 @@
+== Overview ==
+This function sets the element to hidden.
+== Signature ==
+<big>hide()</big>
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Input'].hide();
+get('elementName').hide();
+</source>
+</div>
