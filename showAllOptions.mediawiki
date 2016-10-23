@@ -1,0 +1,11 @@
+== Overview ==
+This function shows all hidden options in the SELECT list.
+== Signature ==
+<big>showAllOptions()</big>
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].showAllOptions();
+</source>
+</div>
