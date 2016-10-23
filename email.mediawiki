@@ -1,0 +1,13 @@
+== Overview ==
+Requires a valid email address be entered into spec control.  Regular expression used for validation: ^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$
+
+== Parameters ==
+( '''options''' )  Includes all optional properties applied to all validators
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+[[Email]]
+spec['Email'].email();
+</source>
+</div>
