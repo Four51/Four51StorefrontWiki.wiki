@@ -1,0 +1,21 @@
+== Overview ==
+Accommodates custom function validators.
+
+== Parameters ==
+( '''options''' )  Includes all optional properties applied to all validators
+
+( '''func''' )  Function for validation.  Must return true or false.
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+[[Name]]
+spec['Name'].custom(
+	function() {
+		var result = spec['Name'].value == 'The Suns';
+		return result;
+	},
+	{ message: "You must type (The Suns)" }
+);
+</source>
+</div>
