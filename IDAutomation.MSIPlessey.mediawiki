@@ -1,0 +1,33 @@
+== Overview ==
+
+The MSI barcode option is specified in IDAutomation Barcode Fonts, Components and Applications to create an MSI Plessey barcode, which includes only numbers. 
+
+== Reference ==
+http://www.idautomation.com/barcode/msi.html
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The variable containing the input to be converted. Proper UPC font must be applied in the template.
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void MSIPlessey(string SpecName, object ErrorMessage)
+{
+	Actions.Break();
+	try
+	{
+		string code = Actions.Variable(SpecName).Value;
+		Actions.Variable(SpecName).Value = CallFontEncoder("MSI", new object[] { code, 0 });
+	}
+	catch (Exception ex)
+	{
+		throw new Actions.Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
