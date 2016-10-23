@@ -1,0 +1,16 @@
+== Overview ==
+This function returns a reference to the control specified.
+
+== Signataure ==
+<big>get(id)</big>
+== Parameters ==
+( '''id''' )  The ID, or in the case of a spec control the Name, of a control.
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+var ctrl = get('Input');
+get('Input').show();
+specForm.get('Input').show();
+</source>
+</div>
