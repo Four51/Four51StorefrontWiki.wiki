@@ -1,0 +1,44 @@
+== Overview ==
+This widget attaches a calendar control to the spec control input.  The user is then able to browse through the calendar and select a date from a visual perspective.  The text representation is controlled by the selection of the calendar helping to enforce date formatting requirements.  Events are exposed that allow you to write code against the widget.  A number of properties are exposed to allow for easy parsing of date items such as the day of the week.
+
+== HTML Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<span class="Calendar">[[Date]]</span>
+</source>
+</div>
+== Advanced Scripting ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div>[[Date]]</div>
+spec['Date'].calendar({
+	width: "80", 
+	format: "DayOfWeek"
+});
+</source>
+</div>
+
+== Options ==
+<ul><li>'''width''': Numeric value for the width of the input control.</li>
+<li>'''format''': The value format of the selection.  Choices include: Year, Month, DayOfMonth, DayOfWeek, FullDate.  If not set the value format mask is MM/DD/YYYY.</li></ul>
+
+== Events ==
+'''onChange()''': Triggered when the values changes and the control loses focus.
+
+== Properties ==
+<ul><li>'''value()''': Returns the value of the control based on the format defined in options.</li>
+<li>'''fullDate()''':  Returns the full date value of the selected date.  Ex: Thu Nov 27 2008 09:22:42 GMT-0600 (Central Standard Time).</li>
+<li>'''dayOfMonth()''': Returns the numeric representation of the selected day of the month.  Ex: 20.</li>
+<li>'''dayOfWeek()''': Returns the string representation of the selected day of the week.  Ex: Monday).</li>
+<li>'''month()''': Returns the text representation of the selected month. Ex: July.</li>
+<li>'''year()''': Returns the numeric representation of the selected year. Ex: 2008.</li></ul>
+
+== Events, Properties and Methods Examples ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Date'].calendar.fullDate();
+spec['Date'].calendar.onChange = function() {
+	alert(spec['Date'].calendar.value());
+}
+</source>
+</div>
