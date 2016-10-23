@@ -1,0 +1,19 @@
+== Overview ==
+This function appends a new option to the end of a SELECT list.
+== Signature ==
+<big>addOption(text[, value][, selected])</big>
+
+== Parameters ==
+( '''text''' ) The display text associated with the option.
+
+( '''value''' ) Optional. The value associated with the option. If omitted, value will be the same as text.
+
+( '''selected''' ) Optional. A boolean representing whether the new item becomes the currently selected item in the SELECT list.
+
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].addOption('New Item', '123456', true);
+</source>
+</div>
