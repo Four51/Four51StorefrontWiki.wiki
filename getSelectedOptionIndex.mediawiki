@@ -1,0 +1,10 @@
+== Overview ==
+This function returns the index of the SELECT list option that is currently selected. “Hidden” options are taken into account (unlike built-in selectedIndex property).
+== Signature ==
+<big>getSelectedOptionIndex()</big>
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].getSelectedOptionIndex();
+</source>
+</div>
