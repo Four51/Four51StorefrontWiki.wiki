@@ -1,0 +1,14 @@
+== Overview ==
+This function sets the source value of an image control type.  The receiving element must be an img type. 
+== Signature ==
+<big>imgSrc(value)</big>
+
+== Parameters ==
+( '''value''' ) The url location of the image.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<img src="" id="imgPlaceHolder" />
+get('imgPlaceHolder').imgSrc('/Images/logo.jpg');
+</source>
+</div>
