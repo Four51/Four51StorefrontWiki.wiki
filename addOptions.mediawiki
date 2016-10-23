@@ -1,0 +1,21 @@
+== Overview ==
+This function appends multiple new options to the end of a SELECT list.
+
+== Signature ==
+<big>addOptions(value[, …])</big>
+
+== Parameters ==
+( '''value''' ) One or more of the following, in any combination:
+<ul><li>An individual value representing the text and value of an option.</li>
+<li>An array, where each item represents the text and value of an option.</li>
+<li>A hash of key/value pairs, where each key represents and option text and value represents option value.</li>
+</ul>
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].addOptions(1,2,3); // individual parameters
+spec['SelectList'].addOptions([1,2,3]); // array
+spec['SelectList'].addOptions({'one': 1, 'two': 2, 'three': 3}); // hash
+spec['SelectList'].addOptions(1, [2, 3], {'four': 4}); // combination
+</source>
+</div>
