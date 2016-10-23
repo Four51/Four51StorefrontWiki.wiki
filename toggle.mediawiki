@@ -1,0 +1,10 @@
+== Overview ==
+This function toggles the control's visibility.  If it is visible it is hidden.  If hidden it is shown.
+== Signature ==
+<big>toggle()</big>
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Input'].toggle();
+</source>
+</div>
