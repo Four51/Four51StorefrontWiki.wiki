@@ -1,0 +1,13 @@
+== Overview ==
+This function changes focus from the current textbox to the specified control when the input length matches the MaxLength property of the textbox.
+== Signature ==
+<big>autoTab(controlName)</big>
+
+== Parameters ==
+( '''controlName''' ) The name of the control that will receive focus.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['City'].autoTab('State');
+</source>
+</div>
