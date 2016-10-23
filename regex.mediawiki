@@ -1,0 +1,23 @@
+== Overview ==
+Accommodates custom regular expression validators. 
+
+== Special Note ==
+Remember that the regular expression is a string.  If your expression contains characters that must be escaped you should include the escape characters in the parameters.  Example "^[2][\d][\d]$" should be entered into your parameters as "^[2][\\d][\\d]$"
+== Parameters ==
+( '''options''' )  Includes all optional properties applied to all validators
+
+( '''regex''' )  String value consisting of a valid regular expression
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+[[Name]]
+spec['Name'].regex(
+	'"(?=^.{6,100}$).*$"',
+	{ 
+		action: "onBlur", 
+		message: "Minimum of 6 characters required" 
+	}
+);
+</source>
+</div>
