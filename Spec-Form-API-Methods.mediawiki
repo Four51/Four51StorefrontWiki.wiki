@@ -1,0 +1,47 @@
+== Overview ==
+Four51 Spec Form API is a collection of JavaScript functions made available to administrator users who have been granted permission to use Advanced Scripting in their product's spec forms.  These methods are designed to ease the complexity of JavaScript by identifying common programming tasks specific to spec forms and creating alternative, easy to understand functions.  Included in each methods definition are the parameter signatures.  Parameters surrounded with [] are considered optional.  If not marked optional you should consider required.
+
+
+== Methods ==
+<ol>
+<li>[[get (id)]]</li>
+<li>[[getOptionIndex]]</li>
+<li>[[getSelectedOptionIndex]]</li>
+<li>[[selectedText]]</li>
+<li>[[selectedValue]]</li>
+<li>[[addOption]]</li>
+<li>[[insertOption]]</li>
+<li>[[addOptions]]</li>
+<li>[[selectOption]]</li>
+<li>[[hideOption]]</li>
+<li>[[hideOptionAt]]</li>
+<li>[[hideOptions]]</li>
+<li>[[hideOptionRange]]</li>
+<li>[[hideOptionRangeAt)]]</li>
+<li>[[hideAllOptions]]</li>
+<li>[[showOption]]</li>
+<li>[[showOptionAt]]</li>
+<li>[[showOptions]]</li>
+<li>[[showOptionRange]]</li>
+<li>[[showOptionRangeAt)]]</li>
+<li>[[showAllOptions]]</li>
+<li>[[removeOption]]</li>
+<li>[[removeOptionAt]]</li>
+<li>[[removeOptions]]</li>
+<li>[[removeOptionRange]]</li>
+<li>[[removeOptionRangeAt)]]</li>
+<li>[[removeAllOptions]]</li>
+<li>[[show]]</li>
+<li>[[hide]]</li>
+<li>[[trigger]]</li>
+<li>[[toggle]]</li>
+<li>[[setText]]</li>
+<li>[[clearText]]</li>
+<li>[[imgSrc]]</li>
+<li>[[autoTab]]</li>
+<li>[[setPopup]]</li>
+<li>[[mask]]</li>
+<li>[[showIf]]</li>
+<li>[[dimlabel]]</li>
+<li>[[counter]]</li>
+</ol>
