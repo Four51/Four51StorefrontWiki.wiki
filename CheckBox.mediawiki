@@ -1,0 +1,40 @@
+== Overview ==
+This widgets creates a check box input type for user form input. Attached to a regular spec, the checked or unchecked value is associated with the spec.  Options to define checked and unchecked values are available.  The default values are true or false.  Text to display to the immediate left of the checkbox may be set in the options.
+
+== HTML Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<span class="CheckBox">[[Box]]</span>
+</source>
+</div>
+== Advanced Scripting ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div>[[Box]]</div>
+spec['Box'].checkbox({
+	checkedValue: 'Yes',
+	uncheckedValue: 'No',
+	displayText: 'Would you like to go to the park?'
+});
+</source>
+</div>
+
+== Options ==
+<ul><li>'''checkedValue''': Determines the value assigned to spec when checkbox is checked.</li>
+<li>'''uncheckedValue''': Determines the value assigned to spec when checkbox is not checked.</li>
+<li>'''displayText''':  Determines the displayed text rendered to the immediate left of the checkbox.</li></ul>
+
+== Events ==
+'''onClick()''':  Triggered when the checkbox is clicked.
+
+== Properties ==
+'''value()''':  Gets the current value based on checkbox state.</li>
+
+== Events, Properties and Methods Examples ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Box'].checkbox.onClick = function() {
+	alert(spec['Time'].checkbox.value());
+}
+</source>
+</div>
