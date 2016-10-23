@@ -1,0 +1,15 @@
+== Overview ==
+This function attaches the functions needed to show and hide another element usually designated as a help message. All appropriate properties are also attached to control how, when and where the control is displayed.
+== Signature ==
+<big>setPopup(elementName)</big>
+
+== Parameters ==
+( '''elementName''' ) The name of the element that will be displayed on mouseover.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div id="HelpItem" class="HelpPopup">Here is the help</div>
+<p>[[Input]]</p>
+spec['Input'].setPopup('HelpItem'); 
+</source>
+</div>
