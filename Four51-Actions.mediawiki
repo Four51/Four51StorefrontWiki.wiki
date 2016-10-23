@@ -43,6 +43,7 @@ Error handling is controlled through the Four51 Document Actions class library. 
 	<li>[[PadEnd]]</li>
 	<li>[[PadStart]]</li>
 	<li>[[PadStartTrim]]</li>
+	<li>[[ParseArray]]</li>
 	<li>[[PostNet]]</li>
 	<li>[[Prefix]]</li>
 	<li>[[ReplaceText]]</li>
