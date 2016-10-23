@@ -1,0 +1,16 @@
+== Overview ==
+This function inserts a new option in a SELECT list at the specific index location.
+== Signature ==
+<big>insertOption(index, text[, value][, selected])</big>
+
+== Parameters ==
+( '''index''' ) The location to insert the new option. The items count begins at 0.
+( '''text''' ) The display text associated with the option.
+( '''value''' ) Optional. The value associated with the option. If omitted, value will be the same as text.
+( '''selected''' )  Optional. A boolean representing whether the new item becomes the currently selected item in the SELECT list.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].insertOption(2, 'New Item', '123456', false);
+</source>
+</div>
