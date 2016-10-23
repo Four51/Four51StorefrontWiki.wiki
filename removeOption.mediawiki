@@ -1,0 +1,14 @@
+== Overview ==
+This function shows all hidden options in the SELECT list.
+== Signature ==
+<big>removeOption(value)</big>
+
+== Parameters ==
+( '''value''' ) The option value or text to remove.
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].removeOption('Testing');
+</source>
+</div>
