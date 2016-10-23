@@ -1,0 +1,14 @@
+== Overview ==
+This function shows the SELECT list option at the given zero-based index, if hidden.
+
+== Signature ==
+<big>showOptionAt(index)</big>
+
+== Parameters ==
+( '''index''' ) The index of the option to show.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].showOptionAt(3);
+</source>
+</div>
