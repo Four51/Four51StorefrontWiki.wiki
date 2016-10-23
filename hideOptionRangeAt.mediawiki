@@ -1,0 +1,15 @@
+== Overview ==
+This function hides the SELECT list options within the given index range, inclusive.
+
+== Signature ==
+<big>hideOptionRangeAt(fromIndex[, toIndex])</big>
+
+== Parameters ==
+( '''fromIndex''' ) The zero-based index of the first option in the SELECT list to hide.
+( '''toValue''' ) Optional. The zero-based index of the last option in the SELECT list to hide. If omitted, all options from fromIndex to the end of the list are hidden.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].hideOptionRangeAt(1, 5);
+</source>
+</div>
