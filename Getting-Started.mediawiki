@@ -1,0 +1,11 @@
+== Overview ==
+<ul>
+<li>To access Advanced Scripting, your administration user must be enabled with appropriate permissions. To enable your user, contact Four51.</li>
+<li>To access the Advanced Scripting interface, do the following.</li>
+<ul>
+<li>Log on to your Four51 administration interface.</li>
+<li>Navigate to a variable product.</li>
+<li>Select the Spec Form link in the left-hand navigation.</li>
+<li>You should now see a tab named Advanced Scripting.  Click this tab to access the interface.  Place your JavaScript code here and click Save. Note that the interface provides auto complete features to ease your code development.</li>
+</ul>
+</ul>
