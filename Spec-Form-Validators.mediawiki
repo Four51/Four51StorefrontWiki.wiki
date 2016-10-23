@@ -1,0 +1,41 @@
+== Overview ==
+Four51 Spec Form Validators are extended validation controls for specific input requirements. Every validators can be defined to fire on one of two events:  onblur, onsubmit.  Controls for displaying validation errors is built into each validators.  The event can be overridden and controlled separately if desired.  It is recommended that you do not override onSuccess or onError unless absolutely necessary.  All validators have identical options exposed.  By default, when validation fails a red exclamation point image is displays with mouse over error message and the control's background property is changed to pink.  On success these errors are cleared.  When the action is defined as "onBlur" the error is marked next to the control, however the form is still allowed to submit.  
+
+== Options: ==
+<ul>
+<li>action: The event that validation should occur.  Two available choices: onSubmit, onBlur.   The default value is onSubmit.</li>
+<li>message: The error message to display when validation fails.  Each individual validator has a specific message.</li>
+<li>onSuccess():  Overridable function called when validation succeed.  A parameter, "ctl", is passed as a reference to the control being validated.</li>
+<li>onError(): Overridable function called when validation fails.  A parameter, "ctl", is passed as a reference to the control being validated.</li>
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Control'].number({ 
+	action: "onBlur",
+	message: "You must enter a number.",
+	onSuccess: function() {
+		alert('Your entry is a number!')
+	},
+	onError: function() {
+		alert('Your entry is not a number!')
+	});
+</source>
+</div>
+== Validators ==
+<ol>
+<li>[[regex]]</li>
+<li>[[custom]]</li>
+<li>[[required]]</li>
+<li>[[requiredIfIndex]]</li>
+<li>[[requiredIfValue]]</li>
+<li>[[number]]</li>
+<li>[[email]]</li>
+<li>[[phone]]</li>
+<li>[[zipfour]]</li>
+<li>[[url]]</li>
+<li>[[minimum]]</li>
+<li>[[maximum]]</li>
+<li>[[date]]</li>
+<li>[[range]]</li>
+</ol>
