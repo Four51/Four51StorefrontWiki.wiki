@@ -1,0 +1,40 @@
+== Overview ==
+This widget creates a three drop down inputs, one each for hour, minutes and ante meridium.  As each value is set the spec value is updated using the normal format for time (Ex: 2:15 pm).
+
+== HTML Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<span class="Time">[[TextSpec]]</span>
+</source>
+</div>
+== Advanced Scripting ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div>[[TextSpec]]</div>
+spec['TextSpec'].time({
+	increment: 15
+});
+</source>
+</div>
+
+== Options ==
+<ul><li>'''increment''': Determines the incremental value for the minutes displayed as choices.  The default value is 1.  Ex: 15 = 00|15|30|45.</li>
+<li>'''debug''': True or false.  When true the control holding the value is displayed.</li></ul>
+
+== Events ==
+'''onChange()''':  Triggered when the selection changes.
+
+== Properties ==
+<ul><li>'''value()''':  Gets the currently selected value.</li>
+<li>'''hour()''': Gets the currently selected hour value.</li>
+<li>'''minute()''': Gets the currently selected minute value.</li>
+<li>'''meridiem()''': Gets the currently selected meridiem value.</li></ul>
+
+== Events, Properties and Methods Examples ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Time'].time.onChange = function() {
+	alert(spec['Time'].time.hour());
+}
+</source>
+</div>
