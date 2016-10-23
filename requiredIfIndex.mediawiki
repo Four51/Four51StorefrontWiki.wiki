@@ -1,0 +1,17 @@
+== Overview ==
+Sets conditional entry requirement entry on spec when index of selection spec matches the comparer parameter.
+
+== Parameters ==
+( '''compared''' )  Spec control to validate when comparison is true.
+
+( '''comparer''' )  The index to trigger requirement of validators.
+
+( '''options''' )  Includes all optional properties applied to all validators
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+[[Name]] [[Title]]
+spec['Name'].requiredIfIndex(spec['Title'], 2);
+</source>
+</div>
