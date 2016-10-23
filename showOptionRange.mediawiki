@@ -1,0 +1,16 @@
+== Overview ==
+This function finds the SELECT list options whose values or text match the given parameters and, if found, shows the range of hidden options that appear in the list between fromValue and toValue, inclusive.
+
+== Signature ==
+<big>showOptionRange(fromValue[, toValue])</big>
+
+== Parameters ==
+( '''fromValue''' ) The value or text of the first option in the SELECT list to show.
+( '''toValue''' ) Optional. The value or text of the last option in the SELECT list to show. If omitted or not found, all options from fromValue to the end of the list are shown.
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].showOptionRange('Testing2', 'Testing6');
+</source>
+</div>
