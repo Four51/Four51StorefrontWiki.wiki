@@ -1,0 +1,13 @@
+== Overview ==
+Requires a valid integer/number be entered into spec control.
+
+== Parameters ==
+( '''options''' )  Includes all optional properties applied to all validators
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+[[Age]]
+spec['Age'].number();
+</source>
+</div>
