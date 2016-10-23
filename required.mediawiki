@@ -1,0 +1,13 @@
+== Overview ==
+Requires a value of any type be entered into spec as validation.
+
+== Parameters ==
+( '''options''' )  Includes all optional properties applied to all validators
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+[[Name]]
+spec['Name'].required();
+</source>
+</div>
