@@ -1,0 +1,55 @@
+== Overview ==
+The JSON object exposing all information related to the user's current cart details.
+
+== Data Contract ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+$451.OrderDetails = {
+	"orderTotal": 0.00,
+	"lineItems": [
+		{ 
+			"specs": [
+				{"name":"image", "value":null},
+				{"name":"Name", "value":"Fri Aug 21 2009"}
+			],
+			"productName":"Scale Image to Fill", 
+			"productID":"Document Actions", 
+			"quantity":1, 
+			"unitPrice":0.000000, 
+			"lineTotal": 0.000000
+		},
+		{ 
+			"specs": [
+				{"name":"$1", "value":null},
+				{"name":"$2", "value":null},
+				{"name":"ImageChoice", "value":"Green Bay"},
+				{"name":"Images", "value":"{Green Bay=gbhome.jpg}\\r\\n{Indianapolis=indyhome.gif}\\r\\n{Tennessee=tenhome.jpg}"}
+			],
+			"productName":"SelectImage", 
+			"productID":"Document Actions", 
+			"quantity":1, 
+			"unitPrice":0.000000, 
+			"lineTotal": 0.000000
+		}
+	]
+}
+
+</source>
+</div>
+
+== Example Usage ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+$.each($451.OrderDetails.lineItems, function(i, line) {
+	alert(line.productName);
+});
+</source>
+</div>
+<br /><br />
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+for (line in $451.OrderDetails.lineItems) {
+	alert($451.OrderDetails.lineItems[line].productName);
+};
+</source>
+</div>
