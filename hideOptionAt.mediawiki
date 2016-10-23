@@ -1,0 +1,14 @@
+== Overview ==
+This function hides the SELECT list option at the given zero-based index.
+
+== Signature ==
+<big>hideOptionAt(index)</big>
+
+== Parameters ==
+( '''index''' ) The index of the option to hide.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].hideOptionAt(3);
+</source>
+</div>
