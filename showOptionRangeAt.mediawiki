@@ -1,0 +1,15 @@
+== Overview ==
+This function shows the hidden SELECT list options within the given index range, inclusive.
+== Signature ==
+<big>showOptionRangeAt(fromIndex[, toIndex])</big>
+
+== Parameters ==
+( '''fromIndex''' ) The zero-based index of the first option in the SELECT list to show.
+( '''toValue''' ) Optional. The zero-based index of the last option in the SELECT list to show. If omitted, all options from fromIndex to the end of the list are shown.
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].showOptionRangeAt(1, 5);
+</source>
+</div>
