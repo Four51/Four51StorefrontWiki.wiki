@@ -1,0 +1,24 @@
+== Overview ==
+This function allows control of user input on text controls.  Placeholders are created and the defined masked enforces conventions.
+== Signature ==
+<big>mask(mask, [placeholder])</big>
+
+== Parameters ==
+( '''mask''' ) The defined input convention
+( '''placeholder ''') Optional placeholder character. Default is "_".
+== Additional Detail ==
+Mask convention is enforced through the following predefined placeholders:
+<ul>
+<li>a - represents an alpha character (A-Z, a-z)</li>
+<li>9 - represents a numeric character (0-9)</li>
+<li>* - represents an alphanumeric character (A-Z,a-z,0-9)</li>
+</ul>
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Date'].mask('99/99/9999');
+spec['Cost'].mask('$99.99');
+spec['Phone'].mask('999.999.9999 x9999', "*");
+spec['SSN'].mask('999-999-9999', '#');
+</source>
+</div>
