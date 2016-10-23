@@ -1,0 +1,13 @@
+== Overview ==
+Requires the entered value be a valid date representation according the JavaScript object reference.  This validation uses the JavaScript Date object function "parse".  You can read about this method here:  http://www.w3schools.com/jsref/jsref_parse.asp  Please note that the parse method is very lenient and may allow poorly formatted dates to be entered.  If you need stricter control you should use the custom validator.
+
+== Parameters ==
+( '''options''' )  Includes all optional properties applied to all validators
+
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+[[Date]]
+spec['Date'].date();
+</source>
+</div>
