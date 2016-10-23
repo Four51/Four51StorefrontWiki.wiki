@@ -1,0 +1,11 @@
+== Overview ==
+This function sets the element to visible.
+== Signature ==
+<big>show()</big>
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Input'].show();
+get('elementName').show();
+</source>
+</div>
