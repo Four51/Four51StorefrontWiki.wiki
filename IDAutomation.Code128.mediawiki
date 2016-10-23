@@ -1,0 +1,33 @@
+== Overview ==
+
+The Code 128 barcode is a high-density linear symbology that encodes text, numbers, numerous functions and the entire 128 ASCII character set (from ASCII 0 to ASCII 128.) It is commonly used for several implementations; and is also referred to as ISBT-128, GS1-128, UCC-128, EAN-128 and USS Code 128.  
+
+== Reference ==
+http://www.idautomation.com/code128faq.html
+
+== Parameters ==
+
+'''SpecName''' (''constant'')
+	The variable containing the input to be converted. Proper UPC font must be applied in the template.
+
+'''ErrorMessage''' (''multiple'' | ''optional'')
+	The error message to return when any error occurs.
+
+== Source Code ==
+<div style="background-color: lightgray; padding:5px;">
+<source lang="csharp">
+public static void Code128(string SpecName, object ErrorMessage)
+{
+	Actions.Break();
+	try
+	{
+		string code = Actions.Variable(SpecName).Value;
+		Actions.Variable(SpecName).Value = CallFontEncoder("Code128", new object[] { code, 0, false });
+	}
+	catch (Exception ex)
+	{
+		throw new Actions.Four51ActionsException(ex.Message, (string)ErrorMessage);
+	}
+}
+</source>
+</div>
