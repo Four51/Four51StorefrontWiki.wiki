@@ -1,0 +1,84 @@
+== Overview ==
+This widget creates a thumbnail and preview image selection interface.  When the image selector is defined the spec control is replaced with a scrolling thumbnail preview of all images and a larger preview when an image is selected.  This is designed to provide an enhanced user input for image choices you make available in your Pageflex project.  Events are exposed that allow you to write code against the widget.  Custom parameters are available to alter the styling of the control. 
+== Instructions ==
+<div> HTML tag must be created that will contain the spec control token. Within the Advanced Scripting tab you must attach the widget to the spec control.  In the attachment you may specify optional parameters that define the rendering of the control.
+<ul>
+<li>When search is enabled it must be configured using the '''image''' array.  The array must now be an array of JSON objects rather than an array of strings (image src).  The search box will appear above the thumbnail list.  The information typed into the search field will use the '''tag''' value as the source of the search.  The thumbnails for ny matching items will be displayed.  Simply clearing the search box will reset the thumbnail list.</li>
+</ul></div>
+
+== Advanced Scripting ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div>[[Image]]</div>
+spec['Image'].imageSelector({
+	width: 500, 
+	height: 185, 
+	thumbnailsize: 50, 
+	bgcolor: "#fff", 
+	bordercolor: "#000", 
+	highlightcolor: "#ff0", 
+	rollovertext: "Click this to insert image", 
+	images: ['/Images/Demo/08-1.gif', '/Images/Demo/08.gif',]
+});
+</source>
+</div>
+
+<strong>Example with search</strong>
+
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div>[[Image]]</div>
+spec['Image'].imageSelector({
+	width: 500, 
+	height: 185, 
+	thumbnailsize: 50, 
+	bgcolor: "#fff", 
+	bordercolor: "#000", 
+	highlightcolor: "#ff0", 
+	rollovertext: "Click this to insert image", 
+	images: [ 
+		{ tag: 'Dallas Home', path: 'Images/Demo/dalhome.jpg'},
+		{ tag: 'Dallas Road', path: 'Images/Demo/dalroad.jpg'},		
+		{ tag: 'Dallas Throwback', path: 'Images/Demo/dalthrow.jpg'},
+		{ tag: 'Green Bay Home', path: 'Images/Demo/gbhome.jpg'},
+		{ tag: 'Green Bay Road', path: 'Images/Demo/gbroad.jpg'},
+		{ tag: 'Green Bay Throwback', path: 'Images/Demo/gbthrow.jpg'}
+	]
+});
+</source>
+</div>
+
+== Options ==
+<ul><li>'''width''': Numeric value for the width of the entire widget</li>
+<li>'''height''': Numeric value for the height of the entire widget.</li>
+<li>'''thumbnailSize''': Numeric value, in pixels, of the width and height of the thumbnails.</li>
+<li>'''bordercolor''': The HTML color value for the border.</li>
+<li>'''highlightColor''': The HTML color value for the border when the mouse hovers the thumbnail.</li>
+<li>'''bgcolor''': The HTML color for the background.</li>
+<li>'''rollovertext''': The tooltip string when the mouse hovers the thumbnail.</li>
+<li>'''effect''': Define animation to perform on thumbnail click. Options include: slideDown, slideUp, fadeIn, show.</li>
+<li>'''debug''': True or false.  When true the control holding the value is displayed.</li>
+<li>'''search''': True or false. When true the images object must be a JSON object with "tag" and "path" defined for each image.</ul>
+
+== Events ==
+<ul><li>'''onThumbnailClick()''':  Triggered by the mouse click on a thumbnail image.</li>
+<li>'''onThumbnailHover()''': Triggered by the mouseover on a thumbnail image.</li>
+<li>'''onChange()''': Triggered after the value of the imageSelector has changed.</li></ul>
+
+== Properties ==
+<ul><li>'''value()''':  Sets or gets the current value on the control.</li>
+<li>'''image()''': Sets or gets the current url of the image selected.</li></ul>
+
+== Methods ==
+'''reset()''':  Resets the control value to null and removes the image preview.
+
+== Events, Properties and Methods Examples ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Image'].imageSelector.reset();
+spec['Image'].imageSelector.value('/images/home.jpg');
+spec['Image'].imageSelector.onThumbnailHover = function() {
+		alert(spec['Image'].imageSelector.value());
+}
+</source>
+</div>
