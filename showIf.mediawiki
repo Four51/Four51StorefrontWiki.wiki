@@ -1,0 +1,37 @@
+== Overview ==
+This function allows control of elements visiblity, driven by selections in a dropdown list.  Elements will be shown or hidden based on the values specified.
+== Signature ==
+<big>showIf( { [showValues] , [showElements] } )</big>
+
+== Parameters ==
+( '''showValues''' ) Can be either a string or an array of strings.  These are the values in the dropdown that will signify that elements should be shown.
+
+( '''showElements''') The ID parameters of elements that should be shown or hidden.
+
+== Additional Information ==
+In the examples below spec['Span'] is a selection spec control with options that include: Show, Another, Hide.
+
+== String Example ==
+<div style="background-color: lightgray; padding:5px">
+<pre>
+<p>[[Span]] <span id="Hider"> This area will be hidden </span></p>
+</pre>
+<source lang="javascript">
+spec['Span'].showIf({
+	showValues: 'Show',
+	showElements: 'Hider'
+});
+</source>
+
+== Array Example ==
+<pre>
+<p>[[Span]] <span id="Hider"> This area will be hidden </span></p>
+<p><span id="Additional">Here's another one</span></p>
+</pre>
+<source lang="javascript">
+spec['Span'].showIf({
+	showValues: ['Show', 'Another'],
+	showElements: ['Hider', 'Additional']
+});
+</source>
+</div>
