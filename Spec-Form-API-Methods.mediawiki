@@ -27,7 +27,7 @@ Four51 Spec Form API is a collection of JavaScript functions made available to a
 <li>[[removeOption]]</li>
 <li>[[removeOptionAt]]</li>
 <li>[[removeOptionRange]]</li>
-<li>[[removeOptionRangeAt)]]</li>
+<li>[[removeOptionRangeAt]]</li>
 <li>[[removeOptions]]</li>
 <li>[[selectedText]]</li>
 <li>[[selectedValue]]</li>
@@ -40,7 +40,7 @@ Four51 Spec Form API is a collection of JavaScript functions made available to a
 <li>[[showOption]]</li>
 <li>[[showOptionAt]]</li>
 <li>[[showOptionRange]]</li>
-<li>[[showOptionRangeAt)]]</li>
+<li>[[showOptionRangeAt]]</li>
 <li>[[showOptions]]</li>
 <li>[[toggle]]</li>
 <li>[[trigger]]</li>
