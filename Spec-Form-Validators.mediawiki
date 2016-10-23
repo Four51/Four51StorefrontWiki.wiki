@@ -24,18 +24,18 @@ spec['Control'].number({
 </div>
 == Validators ==
 <ol>
-<li>[[regex]]</li>
 <li>[[custom]]</li>
+<li>[[date]]</li>
+<li>[[email]]</li>
+<li>[[minimum]]</li>
+<li>[[maximum]]</li>
+<li>[[number]]</li>
+<li>[[phone]]</li>
+<li>[[range]]</li>
+<li>[[regex]]</li>
 <li>[[required]]</li>
 <li>[[requiredIfIndex]]</li>
 <li>[[requiredIfValue]]</li>
-<li>[[number]]</li>
-<li>[[email]]</li>
-<li>[[phone]]</li>
-<li>[[zipfour]]</li>
 <li>[[url]]</li>
-<li>[[minimum]]</li>
-<li>[[maximum]]</li>
-<li>[[date]]</li>
-<li>[[range]]</li>
+<li>[[zipfour]]</li>
 </ol>
