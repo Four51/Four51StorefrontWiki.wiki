@@ -1,0 +1,13 @@
+== Overview ==
+This function triggers the event specified for the control.
+== Signature ==
+<big>trigger(eventName)</big>
+
+== Parameters ==
+( '''eventName''' ) The name of the event to trigger (must be valid event).
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Input'].trigger('onmouseover');
+</source>
+</div>
