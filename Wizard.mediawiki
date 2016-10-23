@@ -1,0 +1,80 @@
+== Overview ==
+This widget creates a wizard like approach for user input.  When the wizard is defined the div container tags within the wizard become the steps.  The wizard is designed to eliminate clutter and present a more friendly form for input to the end user.  Events are exposed that allow you to write code against the widget.  
+== Instructions ==
+For a simple implementation create a <div> HTML tag must be created and a class defined as "Wizard".  For advanced implementations, do not include the class definition "Wizard", and add an "ID" attribute to the top level element.  Within this <div> tag all other <div> tags become the individual panels of the wizard.  There is no limit on the number of panels (steps) in the wizard.  Additionally, navigation buttons are inserted into the wizard and a border is set around the entire widget.
+
+== HTML Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div class="Wizard">
+	<div>[[FirstName]]&nbsp;[[LastName]]</div>
+	<div>[[Address]]</div>
+	<div>[[City]], [[State]] [[Zip]]</div>
+	<div>[[Phone]]</div>
+</div>
+</source>
+</div>
+== Advanced Scripting ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div id="Wizard">
+	<div>[[FirstName]]&nbsp;[[LastName]]</div>
+	<div>[[Address]]</div>
+	<div>[[City]], [[State]] [[Zip]]</div>
+	<div>[[Phone]]</div>
+</div>
+get('Wizard').wizard({
+	border: "1px solid rgb(0,0,0)", 
+	margin: "5px", 
+	padding: "5px", 
+	width: "100%", 
+	height: "500px", 
+	buttonAlign: "right", 
+	buttonTextBack: "previous", 
+	buttonTextForward: "next" 
+});
+</source>
+</div>
+
+== Options ==
+<ul><li>'''border''': CSS style for defining a border around the entire wizard.</li>  
+<li>'''margin''': CSS style for defining margin around the entire wizard.</li>
+<li>'''padding''': CSS style for defining margin around the entire wizard.</li>
+<li>'''width''': CSS style for defining width of the entire wizard.</li>
+<li>'''height''': CSS style for defining height of the entire wizard.</li>
+<li>'''buttonAlign''': CSS style for alignment of navigation buttons in wizard.</li>
+<li>'''buttonTextBack''': Text assigned to back navigation button.</li>
+<li>'''buttonTextForward''': Text assigned to forward navigation button.</li>
+<li>'''debug''': True or false.  When true the control holding the value is displayed.</li></ul>
+
+== Events ==
+<ul><li>'''onBeforeMoveBack()''':  Triggered by an action causing the wizard to step back.  Return true to allow action to complete.</li>
+<li>'''onBeforeMoveForward()''': Triggered by an action causing the wizard to step forward.  Return true to allow action to complete.</li>
+<li>'''onAfterMoveBack()''': Triggered after the action to step back.  Return true to allow action to complete.</li>
+<li>'''onAfterMoveForward()''': Triggered after the action to step forward.  Return true to allow action to complete.</li>
+<li>'''onError()''': Error handling for wizard navigation.  By default an alert is displayed notifying user the navigation is out of range.</li></ul>
+
+== Properties ==
+'''index()''':  Gets the current index of the wizard panels (0 based).
+== Methods ==
+<ul><li>'''moveForward()''': Forces wizard to step forward.</li>
+<li>'''moveBack()''': Forces wizard to step back.</li>
+<li>'''moveTo(index)''': Forces wizard to move to the panel/step identified by the index parameter.</li></ul>
+
+== Events, Properties and Methods Examples ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+specForm.wizard.onBeforeMoveBack = function() {
+	alert('moving back to index: ' + specForm.wizard.index());
+	return true;
+}
+
+specForm.wizard.moveTo(2);
+
+specForm.wizard.onError = function() {
+	specForm.wizard.moveTo(0);
+}
+</source>
+</div>
+== Error Handling ==
+When a panel is referenced that does not exists an IndexOutofBounds exception will be thrown and an alert will pop up in the browser.  All actions will be cancelled.  The event onError is called when this error is caught.
