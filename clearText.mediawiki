@@ -1,0 +1,10 @@
+== Overview ==
+This function removes the text value for the control.
+== Signature ==
+<big>clearText()</big>
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Input'].clearText();
+</source>
+</div>
