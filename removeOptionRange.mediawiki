@@ -1,0 +1,14 @@
+== Overview ==
+This function finds the SELECT list options whose values or text match the given parameters and, if found, removes the range of options that appear in the list between fromValue and toValue, inclusive.
+== Signature ==
+<big>removeOptionRange(fromValue[, toValue])</big>
+
+== Parameters ==
+( '''fromValue''' ) The value or text of the first option in the SELECT list to remove.
+( '''toValue''' ) Optional. The value or text of the last option in the SELECT list to remove. If omitted or not found, all options from fromValue to the end of the list are removed.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['SelectList'].removeOptionRange('Testing2', 'Testing6');
+</source>
+</div>
