@@ -1,0 +1,14 @@
+== Overview ==
+This function adds a character counter below the spec.  The receiving spec must be a single-line or multi-line text spec. This function does not work with the HTML toolbar. 
+== Signature ==
+<big>counter( { [maxlength] } )</big>
+
+== Parameters ==
+( '''maxlength''' ) The max-length used when displaying the counter. This parameter is required for the function to work with multi-line text specs. This value does not affect the actual max-length of the HTML element associated with the spec.
+== Example ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+spec['Input'].counter();
+spec['Paragraph'].counter({maxlength:100});
+</source>
+</div>
