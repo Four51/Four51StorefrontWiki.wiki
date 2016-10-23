@@ -1,0 +1,19 @@
+== Overview ==
+This function places text within a spec that acts as a label. Once the spec receives focus the label is removed.  It is not saved to the variant if a value is never entered.
+
+== Advanced Scripting ==
+<div style="background-color: lightgray; padding:5px">
+<source lang="javascript">
+<div>[[Title]]</div>
+spec['Title'].dimlabel({
+    fadeColor: '#ccc',
+    solidColor: 'black',
+    defaultText: 'Enter your title here...'
+});
+</source>
+</div>
+
+== Options ==
+<ul><li>'''fadeColor''': The html color of the text when the label is visible.</li>  
+<li>'''solidColor''': The html color of the text when a value is entered.</li>
+<li>'''defaultText''': The label text.</li></ul>
