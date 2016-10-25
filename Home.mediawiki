@@ -1,5 +1,5 @@
 == Overview ==
-This wiki is designed to be a resource for advanced features of the Four51 Storefront platform. In each section detailed documentation is provided to help guide you through the usage.  Examples are provided, and in many cases actual source code is available.  
+This wiki is designed to be a resource for advanced features of the Four51 Storefront platform. '''Please note''' that the Spec Form API and Four51 Objects are only applicable for customization of 1.0 sites.  Information regarding the complete customization of a 2.0 site can be found in the Four51 Storefront project link below.  In each section of this wiki, detailed documentation is provided to help guide you through the usage.  Examples are provided, and in many cases actual source code is available.  
 
 Four51 Document Actions are a compiled library of functions for use in your Pageflex projects.  The documentations contains the parameter type and a brief overview of the purpose.  Keep in mind that it is possible to combine the document actions to perform even more intricate tasks.
 
@@ -10,9 +10,10 @@ The resource downloads are provided for quick access to download the resources. 
 == Projects ==
 
 <ul>
-<li>[[Four51 Document Actions]]</li>
-<li>[[Spec Form API]]</li>
-<li>[[Four51 Objects]]</li>
+<li>[https://github.com/Four51/AngularJSOrder Four51 Storefront] for 2.0 sites</li>
+<li>[[Four51 Document Actions]] for Pageflex project files</li>
+<li>[[Spec Form API]] for 1.0 sites</li>
+<li>[[Four51 Objects]] for 1.0 sites</li>
 </ul>
 
 == Resource Downloads ==
