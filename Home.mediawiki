@@ -11,9 +11,11 @@ The resource downloads are provided for quick access to download the resources. 
 
 <ul>
 <li>[https://github.com/Four51/AngularJSOrder Four51 Storefront] for 2.0 sites</li>
-<li>[[Four51 Document Actions]] for Pageflex project files</li>
+<li>[https://github.com/Four51/CustomSolutions Custom Solutions] for 2.0 sites</li>
+<li>[[Spec Form Directives]] for 2.0 sites</li>
 <li>[[Spec Form API]] for 1.0 sites</li>
 <li>[[Four51 Objects]] for 1.0 sites</li>
+<li>[[Four51 Document Actions]] for Pageflex project files</li>
 </ul>
 
 == Resource Downloads ==
