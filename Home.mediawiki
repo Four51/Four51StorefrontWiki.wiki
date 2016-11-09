@@ -1,5 +1,9 @@
 == Overview ==
-This wiki is designed to be a resource for users of Four51 Storefront. '''Please note''' that the Spec Form API and Four51 Objects are only applicable for customization of 1.0 sites.  Information regarding the complete customization of a 2.0 site can be found in the Four51 Storefront project link below.  In each section of this wiki, detailed documentation is provided to help guide you through the usage.  Examples are provided, and in many cases actual source code is available.  
+This wiki is designed to be a resource for users of Four51 Storefront. Four51 Storefront is a hybrid SAAS\PAAS application used to build B2B and B2C ecommerce sites that encompasses a SAAS administrative, buyer and supplier interface and an open source project for creating responsive, single page application buyer interfaces that consume the Four51 Storefront API.
+
+'''Please note''' that the SAAS applications are often referred to as 1.0 and the responsive single page application is referred to as 2.0.  Information regarding the complete customization of Four51 Storefront can be found in the Project links below.  In each section of this wiki, detailed documentation is provided to help guide you through the usage.  Examples are provided, and in many cases actual source code is available.  
+
+Four51 Storefront for 2.0 sites is an open source AngularJS project that allows for complete customization of a Four51 buyer experience.
 
 Four51 Document Actions are a compiled library of functions for use in your Pageflex projects.  The documentations contains the parameter type and a brief overview of the purpose.  Keep in mind that it is possible to combine the document actions to perform even more intricate tasks.
 
