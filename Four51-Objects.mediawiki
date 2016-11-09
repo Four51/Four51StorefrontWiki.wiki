@@ -7,17 +7,14 @@ presentation of the buyer experience to suit your customers’ needs.
 <li>All objects are extended off the <i>$451</i> object on every page.  Commonly this is referred to as a "namespace" to project against conflicts in other script libraries such as jQuery. The $451 object resides in a protected script file, but is always accessible in all scripts loaded on the page. Many objects are extended on this object and have been documented throughout this wiki.</li>
 <li>Inserting scripts into your site should always be done through the theme files.</li>
 </ul>
-
 == Best Practices ==
-<ul>
-<li>Script management</li>
-<ul>
-<li>It is highly recommended that all scripts you create be stored in a separate file within your theme folder</li>
-<li>Reference any scripts by adding the "<script>" tag at the bottom of the template.htm file, just above the "<html>" tag</li>
-</ul>
-<li>Consider wrapping all your scripts in the jquery document ready shortcut function: $(function() { ... });</li>
-<li>Avoid unhandled script exceptions. Unhandled errors in the browser can often stop all scripts from continuing, resulting catastrophic site failures.</li>
-</ul>
+
+Script Management
+
+- It is recommended that all scripts you create be stored in a separate file within your theme folder.<br />
+- Reference any scripts by adding the <script> tag at the bottom of the template.htm file.<br />
+- Consider wrapping all your scripts in the jquery document ready shortcut function: $(function() { ... });<br />
+- Avoid unhandled script exceptions. Unhandled errors in the browser can often stop all scripts from continuing, resulting catastrophic site failures.
 
 == [[Four51 Objects]] ==
 <ul>
