@@ -5,16 +5,25 @@ This wiki is designed to be a resource for users of Four51 Storefront. Four51 St
 
 Four51 Storefront for 2.0 sites is an open source AngularJS project that allows for complete customization of a Four51 buyer experience.
 
+Four51 Storefront API for 2.0 sites contains the documentation for usage of the API to build custom buyer interfaces.
+
+Custom Solutions for 2.0 sites is an open source project containing a step by step guide for implementing additional features to your buyer sites.
+
+Spec Form Directives for 2.0 sites is a repository of useful AngularJS directives for usage on Spec Forms and Product Detail Templates.
+
+The Spec Form API for 1.0 sites is the JavaScript library of Methods, Widgets and Validators loaded into your 1.0 site spec form.
+
+Four51 Objects for 1.0 sites exposes some JSON objects throughout the application to create custom business logic or user experiences.
+
 Four51 Document Actions are a compiled library of functions for use in your Pageflex projects.  The documentations contains the parameter type and a brief overview of the purpose.  Keep in mind that it is possible to combine the document actions to perform even more intricate tasks.
 
-The Spec Form API is the JavaScript library loaded into your Storefront project spec form.  It's broken out into 3 sections: Methods, Widgets and Validators.  Methods are simple functions extended on the spec variables as well as all elements in the form. Widgets are meant to provide specific functionality in the form that normally requires complicated JavaScript code.  For example, you can turn a simple spec text box into a calendar control.  Most of the widgets do not even require writing actual JavaScript code.  Lastly the validators are designed to provide greater control over input by the users.  Instead of just requiring a value you can require specific values like numbers only.
-
-The resource downloads are provided for quick access to download the resources.  Use the compiled library in your pageflex projects, but you can use the source library as a guide to creating your own document actions.  The sample project is a great resource for seeing how to use the document actions in your project.  It's nearly 100% coverage of all document actions available in the library.
+The resource downloads are provided for quick access to download the resources.  Use the compiled library in your Pageflex projects, or use the source library as a guide to creating your own document actions.  The sample project is a great resource for seeing how to use the document actions in your project.  It's nearly 100% coverage of all document actions available in the library.
 
 == Projects ==
 
 <ul>
 <li>[https://github.com/Four51/AngularJSOrder Four51 Storefront] for 2.0 sites</li>
+<li>[http://four51.github.io/#/api Four51 Storefront API] for 2.0 sites</li>
 <li>[https://github.com/Four51/CustomSolutions Custom Solutions] for 2.0 sites</li>
 <li>[[Spec Form Directives]] for 2.0 sites</li>
 <li>[[Spec Form API]] for 1.0 sites</li>
